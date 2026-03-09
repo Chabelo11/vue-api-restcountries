@@ -40,9 +40,6 @@ npx gh-pages -d dist
 # Opción B — subir manualmente la carpeta dist como rama gh-pages
 ```
 
-> ⚠️ Asegúrate de que `vite.config.js` tenga `base: '/vue-api-restcountries/'`
-> para que los assets carguen correctamente en GitHub Pages.
-
 ## 🔗 API utilizada
 
 ```
